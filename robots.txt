@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://airwayinsights.com/sitemap.xml
